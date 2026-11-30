@@ -10,7 +10,7 @@
 export type Tool = { name: string; color: string | null; path: string; glyph: boolean };
 
 export const strengths: Array<{ name: string; note: string }> = [
-  { name: "A team of one", note: "Websites, ads, ERP, automations, brand and IT for three companies, end to end." },
+  { name: "A team of one", note: "Websites, ads, ERP, automations, brand and IT for a five-company group, end to end." },
   { name: "Measured in money", note: "Every channel tracked to invoiced revenue, not clicks." },
   { name: "Mentoring", note: "Two marketing interns directed across design, print, site visits and video." },
 ];

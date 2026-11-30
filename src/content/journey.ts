@@ -109,7 +109,7 @@ export const milestones: Milestone[] = [
     at: "dubai",
     date: "2025-05",
     title: "Head of Technology, Lapiz Group",
-    subtitle: "IT, marketing and operations across three companies",
+    subtitle: "IT, marketing and operations across five companies",
     summary: "Built the group's digital channel from zero: six websites, Google Ads, SEO, Zoho ERP automation.",
   },
   {
