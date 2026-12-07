@@ -1,8 +1,13 @@
-# Tarun Shukla — Portfolio
+<p align="center"><img src=".github/banner.svg" alt="tarunshukla.com. Case studies of the websites and tools I build." width="100%"/></p>
 
-**Live:** https://tarunshukla.com
+<p align="center">
+  <a href="https://tarunshukla.com"><img src="https://img.shields.io/badge/Live-tarunshukla.com-3aa0ff?style=for-the-badge" alt="Live site"/></a>
+  <img src="https://img.shields.io/badge/Lighthouse-100%20%2F%20100%20%2F%20100%20%2F%20100-2ea043?style=for-the-badge" alt="Lighthouse 100 on every route"/>
+</p>
 
-Personal portfolio built for speed and for getting hired: **Lighthouse 100 / 100 / 100 / 100** on every route, mobile and desktop, enforced locally and in CI.
+# Tarun Shukla: portfolio
+
+Case studies of production websites, AI automation and Zoho tools, built for speed: **Lighthouse 100 / 100 / 100 / 100** on every route, mobile and desktop, enforced locally and in CI.
 
 ## Stack
 
@@ -13,15 +18,15 @@ Personal portfolio built for speed and for getting hired: **Lighthouse 100 / 100
 | Motion | GSAP 3.15 (ScrollTrigger, SplitText, MotionPath) + Lenis on one `gsap.ticker`, React `<ViewTransition>` for routes |
 | 3D | Vanilla three.js 0.187 (one renderer per scene, render-on-demand, DPR-capped, disposed on unmount) |
 | Fonts | Geist · Geist Mono · Instrument Serif Italic via `next/font` |
-| Content | Typed data in `src/content/**` — every metric carries a `source` |
-| Contact | Server Action → Resend (+ Cloudflare Turnstile, honeypot, timing check); `mailto:` fallback when unconfigured |
+| Content | Typed data in `src/content/**`: every metric carries a `source` |
+| Contact | Server Action to Resend (+ Cloudflare Turnstile, honeypot, timing check); `mailto:` fallback when unconfigured |
 | QA | ESLint · `tsc` · Lighthouse runner (`scripts/lighthouse.mjs`) · GitHub Actions |
 
 ## Showpieces
 
-- **Hero "signal field"** — a point cloud that resolves out of noise into a procedural wireframe Dubai skyline (Burj Khalifa, Burj Al Arab, Museum of the Future, 13 towers). `src/components/scene/hero/`.
-- **Work grid** (`/work`) — an infinite, curved, draggable WebGL grid of the 12 case-study covers: runtime atlas, hover glow, press-zoom, inertia, hand-written lens pass, keyboard pan. The DOM index underneath is the accessible twin. `src/components/scene/work-grid/`.
-- **The route** (`/about`, teaser on `/`) — scroll-driven SVG route Bhopal → Singapore → Dubai with a MotionPath marker, camera pan/zoom and milestone cards; click a painting to **enter the scene**: a three.js 2.5D diorama with the milestones floating along a path. `src/components/scene/journey/`.
+- **Hero "signal field"**: a point cloud that resolves out of noise into a procedural wireframe Dubai skyline (Burj Khalifa, Burj Al Arab, Museum of the Future, 13 towers). `src/components/scene/hero/`.
+- **Work grid** (`/work`): an infinite, curved, draggable WebGL grid of the 12 case-study covers: runtime atlas, hover glow, press-zoom, inertia, hand-written lens pass, keyboard pan. The DOM index underneath is the accessible twin. `src/components/scene/work-grid/`.
+- **The route** (`/about`, teaser on `/`): scroll-driven SVG route Bhopal to Singapore to Dubai with a MotionPath marker, camera pan/zoom and milestone cards; click a painting to **enter the scene**: a three.js 2.5D diorama with the milestones floating along a path. `src/components/scene/journey/`.
 
 Everything heavy loads only after the first user gesture (or 3.5 s after `load`), never on touch for the WebGL grid/diorama, and never under `prefers-reduced-motion`. The LCP element on every page is text.
 
@@ -31,8 +36,8 @@ Everything heavy loads only after the first user gesture (or 3.5 s after `load`)
 npm run dev          # dev server
 npm run check        # lint + typecheck + build
 npm run lighthouse   # audit mobile + desktop; LH_PATHS="/,/work" LH_RUNS=3 LH_URL=https://… npm run lighthouse
-npm run shots        # Playwright screenshots of the live client sites → assets/src/screens
-npm run images       # sharp + thumbhash pipeline → public/images + src/lib/images/manifest.json
+npm run shots        # Playwright screenshots of the live client sites to assets/src/screens
+npm run images       # sharp + thumbhash pipeline to public/images + src/lib/images/manifest.json
 ```
 
 ## Repo system
