@@ -20,7 +20,7 @@ export const capabilities: Capability[] = [
     title: "ERP & operations",
     blurb: "Zoho Books, Inventory and CRM taken in-house: automations, backfills, a Chrome add-on and daily reports.",
     items: ["Zoho One", "Deluge", "Python", "Chrome extensions", "E-invoicing readiness"],
-    stat: { label: "sales orders closed", value: "7,321", source: "resume" },
+    stat: { label: "sales orders closed", value: "7,324", source: "resume" },
   },
   {
     id: "ai",

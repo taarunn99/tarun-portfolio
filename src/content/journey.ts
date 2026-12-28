@@ -172,7 +172,7 @@ export const milestones: Milestone[] = [
     at: "dubai",
     date: "2026-10",
     title: "Zoho stock-sync automation",
-    summary: "7,321 stuck orders closed, 776,478 units corrected, zero errors.",
+    summary: "7,324 stuck orders closed, 776,478 units corrected, zero errors.",
     href: "/work/zoho-stock-sync",
   },
 ];

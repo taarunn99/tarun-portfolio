@@ -60,7 +60,7 @@ export const services: Service[] = [
       "UAE e-invoicing (Peppol/ASP) readiness plan",
     ],
     outcomes: [
-      "7,321 stuck sales orders closed with 8,346 auto-generated packages and shipments, zero errors",
+      "7,324 stuck sales orders closed with 8,346 auto-generated packages and shipments, zero errors",
       "776,478 units corrected across 1,475 items; stock gap down 96.5%",
       "AED 90,000 to 160,000 in outside quotes avoided by fixing Zoho in-house",
     ],
@@ -68,7 +68,7 @@ export const services: Service[] = [
     faq: [
       {
         q: "Will this break our existing Zoho setup?",
-        a: "Every automation is idempotent, marker-tagged and tested against a copy before it runs on live data. The stock-sync backfill touched 7,321 orders with zero errors.",
+        a: "Every automation is idempotent, marker-tagged and tested against a copy before it runs on live data. The stock-sync backfill touched 7,324 orders with zero errors.",
       },
       {
         q: "Can you connect Zoho to AI tools?",
